@@ -22,7 +22,7 @@ let package = Package(
         .target(
             name: "YF_CroMax_Target",
             dependencies: [
-                "YF_CroMax_Binary"
+                "YF_CroMax_Binary",
                 .product(name: "YF_Core", package: "YF_Core_SPM")
             ]
         ),
